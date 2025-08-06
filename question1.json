@@ -1,0 +1,62 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "<div style='display:flex'><div style='width:50%'>Sophia sees a clock showing a flight’s departure time. What time will it be in 30 minutes?</div><div style='width:50%'><img width='50%' src='./question/1.png'></div></div>",
+    "options": ["12:15", "1:15", "12:45", "1:30"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "<div style='display:flex'><div style='width:50%'>Another clock shows a departure time. Can you calculate what time it will be in 15 minutes?</div><div style='width:50%'><img width='50%' src='./question/2.png'></div></div>",
+    "options": ["7:00", "7:15", "6:45", "6:30"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "<div style='display:flex'><div style='width:50%'>Sophia is checking a flight that departs soon. What time will it be in 30 minutes?</div><div style='width:50%'><img width='50%' src='./question/3.png'></div></div>",
+    "options": ["12:15", "12:30", "12:45", "1:00"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "<div style='display:flex'><div style='width:50%'>A colleague asks Sophia to check a clock. What time will it be in 45 minutes?</div><div style='width:50%'><img width='50%' src='./question/4.png'></div></div>",
+    "options": ["7:00", "6:45", "7:30", "7:15"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q5",
+    "question": "<div style='display:flex'><div style='width:50%'>Sophia notices a flight scheduled to depart soon. What time will it be in 15 minutes?</div><div style='width:50%'><img width='50%' src='./question/5.png'></div></div>",
+    "options": ["4:00", "4:15", "4:30", "4:45"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "<div style='display:flex'><div style='width:50%'>Look at this clock. What time will it be in 1 hour?</div><div style='width:50%'><img width='50%' src='./question/6.png'></div></div>",
+    "options": ["5:30", "5:45", "6:00", "6:15"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Another flight is set to take off. Look at this clock. What time will it be in 30 minutes?<br><img width='35%' src='./question/7.png'>",
+    "options": ["9:15", "9:30", "9:45", "10:00"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8",
+    "question": "<div style='display:flex'><div style='width:50%'>Sophia looks at a clock and calculates what time it will be in 3 hours?</div><div style='width:50%'><img width='50%' src='./question/8.png'></div></div>",
+    "options": ["5:30", "6:30", "7:30", "9:30"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "A long-haul flight departs soon. Look at this clock. What time will it be in 15 minutes?<br><img width='35%' src='./question/9.png'>",
+    "options": ["2:15", "2:30", "2:45", "3:00"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "<div style='display:flex'><div style='width:50%'>Sophia needs to check another schedule. Look at this clock. What time will it be in 30 minutes?</div><div style='width:50%'><img width='50%' src='./question/10.png'></div></div>",
+    "options": ["11:15", "11:45", "12:45", "12:15"],
+    "correct": 3
+  }
+]
